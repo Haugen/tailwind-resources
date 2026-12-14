@@ -22,6 +22,7 @@ Sometimes we want a head start with our Tailwind development. This list provides
 - Kitwind, https://kitwind.io/
 - Kutty, https://kutty.netlify.app/
 - RippleUI, https://www.ripple-ui.com/
+- Snow UI (React), https://snow-ui.holakirr.com/
 
 ## Headless components
 
